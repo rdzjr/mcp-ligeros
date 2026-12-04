@@ -11,4 +11,4 @@ Primera versión pública.
 - `web.py`: `buscar` con Tavily (si hay clave) y respaldo en DuckDuckGo; `leer_pagina` con bloqueo de direcciones locales y privadas (protección SSRF), también tras redirecciones.
 - `buzon.py`: `chats`, `dejar_mensaje` (con adjuntos largos y renglón en `Tablero.md`), `leer_respuestas`; solo agrega al final, nunca reescribe; rechaza secretos.
 - Configuración por variables de entorno y ejemplo `mcp.ejemplo.json` para `llama-server --mcp-servers-config`.
-- Pruebas automáticas (`tests/`, solo biblioteca estándar) y GitHub Actions en Linux y Windows con Python 3.9, 3.12 y 3.13.
+- Pruebas automáticas (`tests/`, solo biblioteca estándar) y GitHub Actions en Linux y Windows con Python 3.10, 3.12 y 3.13.
