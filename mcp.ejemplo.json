@@ -1,0 +1,30 @@
+{
+ "mcpServers": {
+  "memoria": {
+   "command": "python",
+   "args": [
+    "-I",
+    "memoria.py"
+   ]
+  },
+  "web": {
+   "command": "python",
+   "args": [
+    "-I",
+    "web.py"
+   ],
+   "timeout_ms": 45000
+  },
+  "buzon": {
+   "command": "python",
+   "args": [
+    "-I",
+    "buzon.py"
+   ],
+   "env": {
+    "BUZON_DIR": "buzon",
+    "BUZON_YO": "Modelo local"
+   }
+  }
+ }
+}
