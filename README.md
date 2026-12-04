@@ -1,7 +1,7 @@
 # mcp-ligeros
 
 [![pruebas](https://github.com/rdzjr/mcp-ligeros/actions/workflows/pruebas.yml/badge.svg)](https://github.com/rdzjr/mcp-ligeros/actions/workflows/pruebas.yml)
-![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue) ![sin dependencias](https://img.shields.io/badge/dependencias-0-brightgreen) ![licencia MIT](https://img.shields.io/badge/licencia-MIT-lightgrey)
+![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue) ![sin dependencias](https://img.shields.io/badge/dependencias-0-brightgreen) ![licencia MIT](https://img.shields.io/badge/licencia-MIT-lightgrey)
 
 Tres servidores MCP pequeños, en **Python puro (sin dependencias)**, para darle a un modelo local
 (por ejemplo con `llama-server` de llama.cpp) **memoria entre chats**, **internet** y un **buzón**
@@ -17,7 +17,7 @@ para dejar mensajes a otros chats o agentes.
 
 ## Por qué
 
-- **Sin pip, sin venv:** un archivo por servidor, solo biblioteca estándar (Python 3.9+).
+- **Sin pip, sin venv:** un archivo por servidor, solo biblioteca estándar (Python 3.10+).
 - **Hechos para estar expuestos con cuidado:** cada uno toca solo lo suyo.
   - `memoria` escribe un único archivo; rechaza notas que parezcan contraseñas, tokens o números de tarjeta.
   - `web` no abre direcciones locales ni de la red privada (evita SSRF si tu chat está en internet).
@@ -65,7 +65,7 @@ También funcionan con cualquier cliente MCP que hable stdio.
 python -m unittest discover -s tests -v
 ```
 
-No necesitan internet ni instalar nada. Corren solas en GitHub Actions (Linux y Windows, Python 3.9 a 3.13) con cada cambio.
+No necesitan internet ni instalar nada. Corren solas en GitHub Actions (Linux y Windows, Python 3.10 a 3.13) con cada cambio.
 
 ### Probar a mano
 
